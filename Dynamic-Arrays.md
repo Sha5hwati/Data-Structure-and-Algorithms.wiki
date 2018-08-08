@@ -44,6 +44,57 @@ Pushing an element on the front of a <u>list</u> is **O(1)** while it is **O(n)*
 Sorting is better in a vector of smaller size because it uses cache memory. But as the size increase, lists have a better performance. This is because, moving pointers is much cheaper than making copy using temp variable.
 
 ## Conclusion
+For smaller data, vector has better performance. Lists are good for larger data, expect for searching and accessing elements.
 
-
+ <table style="width:100%">
+  <tr>
+    <th>Operation</th>
+    <th>Vector</th>
+    <th>List</th>
+    <th> Better </th>
+    <th> Reason </th>
+  </tr>
+  <tr>
+    <td>access</td>
+    <td>O(1)</td>
+    <td>O(n)</td>
+    <td>vector</td>
+    <td>contiguous memory</td>
+  </tr>
+  <tr>
+    <td>push_back</td>
+    <td>O(1)</td>
+    <td>O(1)</td>
+    <td>vector</td>
+    <td>extra memory</td>
+  </tr>
+  <tr>
+    <td>find</td>
+    <td>O(n)</td>
+    <td>O(n)</td>
+    <td>vector</td>
+    <td>contiguous memory (cache)</td>
+  </tr>
+  <tr>
+    <td>insert</td>
+    <td>O(n)</td>
+    <td>O(1)</td>
+    <td>list</td>
+    <td>only moving pointers, not the other elements</td>
+  </tr>
+  <tr>
+    <td>remove</td>
+    <td>O(n)</td>
+    <td>O(1)</td>
+    <td>list</td>
+    <td>only moving pointers, not the other elements</td>
+  </tr>
+  <tr>
+    <td>push_front</td>
+    <td>O(n)</td>
+    <td>O(1)</td>
+    <td>list</td>
+    <td>only moving pointers, not the other elements</td>
+  </tr>  
+</table> 
 
