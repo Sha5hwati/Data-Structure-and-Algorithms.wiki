@@ -34,4 +34,16 @@ Even if the find is better in vectors, compared to list, it only helps for small
 
 ![vector better for small elements](http://chart.apis.google.com/chart?cht=lc&chs=500x500&chma=10,10,10,40&chf=c,lg,90,FFFFFF,0.2,DDDDDD,0%7Cbg,s,00000000&chtt=Insert%20%2832%20bytes%29%20-%20Milliseconds%20%28less%20is%20better%29&chdl=vector%7Clist&chdlp=b&chco=0F83D6,C40E1D,40FF00,EBE015,A3A3A3,007070,00FFFF,CC7000,00CC70,CC0070,7000CC,A370CC&chd=e:LJMYOCPRRVTZ,xiupyX5y72..&chxl=1:%7Cn=1%27000%7Cn=2%27000%7Cn=4%27000%7Cn=6%27000%7Cn=8%27000%7Cn=10%27000&chxt=y,x&chxr=0,0,155) ![lists better for larger elements](http://chart.apis.google.com/chart?cht=lc&chs=500x500&chma=10,10,10,40&chf=c,lg,90,FFFFFF,0.2,DDDDDD,0%7Cbg,s,00000000&chtt=Insert%20%281024%20bytes%29%20-%20Milliseconds%20%28less%20is%20better%29&chdl=vector%7Clist&chdlp=b&chco=0F83D6,C40E1D,40FF00,EBE015,A3A3A3,007070,00FFFF,CC7000,00CC70,CC0070,7000CC,A370CC&chd=e:jOliuFz05Q..,DODJDsEAEIEa&chxl=1:%7Cn=1%27000%7Cn=2%27000%7Cn=4%27000%7Cn=6%27000%7Cn=8%27000%7Cn=10%27000&chxt=y,x&chxr=0,0,3308)
 
+### remove
+The behavior of remove is similar to inserts. It takes ****O(1)**** in <u>list</u> but **O(n)** in a <u>vector</u>.
+
+### push_front
+Pushing an element on the front of a <u>list</u> is **O(1)** while it is **O(n)** for a <u>vector</u>. For each insert, the elements are moved down in the vector making it expensive.
+
+### sort
+Sorting is better in a vector of smaller size because it uses cache memory. But as the size increase, lists have a better performance. This is because, moving pointers is much cheaper than making copy using temp variable.
+
+## Conclusion
+
+
 
