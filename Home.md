@@ -1,7 +1,7 @@
 ***
 DATA STRUCTURES & ALGORITHMS 
 ***
-* Dynamic arrays
+* [Dynamic Arrays](https://github.com/Shash0405/algorithms/wiki/Dynamic-Arrays)
 * Searching
 * Sorting
  
