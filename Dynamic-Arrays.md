@@ -1,4 +1,3 @@
-# DYNAMIC ARRAYS
 
 ### Arrays
 Arrays are data structures that help store multiple values in a single variable. The disadvantages of are that
