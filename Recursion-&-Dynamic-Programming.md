@@ -7,4 +7,4 @@ Iteratively, it can be constant memory but sometime, recursion is easier to impl
 ## Dynamic Programming
 Dynamic programming amounts to breaking down an optimization problem into simpler sub-problems, and storing the solution (memoization) to each sub-problem so that each sub-problem is only solved once. 
 
-In case of calculation fibinacci sequence, this makes the complexity **O(n)** from **O(2^n(**.
+In case of calculation fibinacci sequence, this makes the complexity **O(n)** from **O(2^n)**.
